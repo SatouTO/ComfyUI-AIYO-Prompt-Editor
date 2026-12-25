@@ -1,0 +1,103 @@
+{
+  "id": "7e314103-d310-49ea-97a2-880ae1fbdb6d",
+  "revision": 0,
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "AiyoPromptEditor",
+      "pos": [
+        230,
+        175
+      ],
+      "size": [
+        478,
+        332
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "AiyoPromptEditor"
+      },
+      "inputs": [
+        {
+          "localized_name": "text",
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "auto_random",
+          "name": "auto_random",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "auto_random"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "opt_text",
+          "name": "opt_text",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "localized_name": "opt_clip",
+          "name": "opt_clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "字符串",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": null
+        },
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "masterpiece, best quality, 1girl, solo, (silver hair:1.2), blue eyes,\nwhite dress, smile, looking at viewer, outdoors, flower field, cherry blossoms,\nblue sky, clouds, sunlight, backlighting, soft lighting, depth of field",
+        false,
+        null
+      ],
+      "widgets_values_named": {
+        "text": "masterpiece, best quality, 1girl, solo, (silver hair:1.2), blue eyes,\nwhite dress, smile, looking at viewer, outdoors, flower field, cherry blossoms,\nblue sky, clouds, sunlight, backlighting, soft lighting, depth of field",
+        "auto_random": false,
+        "打开提示词编辑器": null
+      }
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.9,
+      "offset": [
+        364.33333333333326,
+        181.22222222222217
+      ]
+    }
+  },
+  "version": 0.4
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.env
+.env.*
+*.dpapi
+*.key
+*.log
+*.tmp
+user/
+.DS_Store
+Thumbs.db
